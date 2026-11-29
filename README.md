@@ -40,43 +40,40 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "samaaron"
-    },
-    "story_text": {
-      "matchLevel": "none",
-      "matchedWords": [],
-      "value": "I squeezed all of Sonic Pi - including SuperCollider's scsynth - into a dynamic lib that runs inside your DAW's process. VST3 on macOS and Windows, AU on macOS.<p>It follows the host's tempo and transport, takes MIDI and audio in, sends MIDI out, and runs as multiple instances. Randomisation is deterministic, so bouncing the same project twice gives the same audio.<p>This has all been possible thanks to SuperSonic - my port of SuperCollider's scsynth. The challenge was re-architecting a multi-process multi-language app that included Erlang, Ruby, C++, to a single library that runs directly inside the DAW's process, with the audio rendered directly in the host's callback.<p>The examples on the page run the same engine compiled to WASM, so you can hear exactly what you'd get without installing anything.<p>The Sonic Pi app and web versions remain free and the hope is that sales from this plugin will help fund further open source work."
+      "value": "oggreen"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Show HN: Sonic Pi as a VST3/AU plugin – live coding inside your DAW"
+      "value": "Show HN: X12sdk – read, check and generate HIPAA X12 claim files in Python"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://sonic-pi.net/plugin.html"
+      "value": "https://github.com/owgreen-dev/x12sdk"
     }
   },
   "_tags": [
     "story",
-    "author_samaaron",
-    "story_50676588",
+    "author_oggreen",
+    "story_50688095",
     "show_hn"
   ],
-  "author": "samaaron",
-  "created_at": "2026-11-28T11:20:28Z",
-  "created_at_i": 1795864828,
+  "author": "oggreen",
+  "children": [
+    50688101
+  ],
+  "created_at": "2026-11-29T14:15:48Z",
+  "created_at_i": 1795961748,
   "num_comments": 0,
-  "objectID": "50676588",
+  "objectID": "50688095",
   "points": 1,
-  "story_id": 50676588,
-  "story_text": "I squeezed all of Sonic Pi - including SuperCollider&#x27;s scsynth - into a dynamic lib that runs inside your DAW&#x27;s process. VST3 on macOS and Windows, AU on macOS.<p>It follows the host&#x27;s tempo and transport, takes MIDI and audio in, sends MIDI out, and runs as multiple instances. Randomisation is deterministic, so bouncing the same project twice gives the same audio.<p>This has all been possible thanks to SuperSonic - my port of SuperCollider&#x27;s scsynth. The challenge was re-architecting a multi-process multi-language app that included Erlang, Ruby, C++, to a single library that runs directly inside the DAW&#x27;s process, with the audio rendered directly in the host&#x27;s callback.<p>The examples on the page run the same engine compiled to WASM, so you can hear exactly what you&#x27;d get without installing anything.<p>The Sonic Pi app and web versions remain free and the hope is that sales from this plugin will help fund further open source work.",
-  "title": "Show HN: Sonic Pi as a VST3/AU plugin – live coding inside your DAW",
-  "updated_at": "2026-11-28T11:23:49Z",
-  "url": "https://sonic-pi.net/plugin.html",
+  "story_id": 50688095,
+  "title": "Show HN: X12sdk – read, check and generate HIPAA X12 claim files in Python",
+  "updated_at": "2026-11-29T14:19:53Z",
+  "url": "https://github.com/owgreen-dev/x12sdk",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-28T11:31:59.141Z"
+  "_extractedAt": "2026-11-29T14:32:28.669Z"
 }
 ```
 
