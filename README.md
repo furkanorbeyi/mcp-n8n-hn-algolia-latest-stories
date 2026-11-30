@@ -40,36 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "philippemnoel"
+      "value": "coryalthoff"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Solving Postgres' Filtered Vector Search Problem"
+      "value": "Will software engineers get replaced in 6 months?"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://www.paradedb.com/blog/filter-aware-vector-searchSolvingPostgres%27CountProblem"
+      "value": "https://coryalthoff.com/essays/will-software-engineers-get-replaced-in-6-months"
     }
   },
   "_tags": [
     "story",
-    "author_philippemnoel",
-    "story_50704340"
+    "author_coryalthoff",
+    "story_50704423"
   ],
-  "author": "philippemnoel",
-  "created_at": "2026-11-30T19:04:19Z",
-  "created_at_i": 1796065459,
+  "author": "coryalthoff",
+  "created_at": "2026-11-30T19:08:12Z",
+  "created_at_i": 1796065692,
   "num_comments": 0,
-  "objectID": "50704340",
+  "objectID": "50704423",
   "points": 1,
-  "story_id": 50704340,
-  "title": "Solving Postgres' Filtered Vector Search Problem",
-  "updated_at": "2026-11-30T19:05:59Z",
-  "url": "https://www.paradedb.com/blog/filter-aware-vector-searchSolvingPostgres%27CountProblem",
+  "story_id": 50704423,
+  "title": "Will software engineers get replaced in 6 months?",
+  "updated_at": "2026-11-30T19:09:14Z",
+  "url": "https://coryalthoff.com/essays/will-software-engineers-get-replaced-in-6-months",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:10:05.193Z"
+  "_extractedAt": "2026-11-30T19:11:05.326Z"
 }
 ```
 
