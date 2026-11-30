@@ -69,7 +69,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "updated_at": "2026-11-30T20:27:17Z",
   "url": "https://deadparrotbbs.com/how-linux-became-ordinary-infrastructure/",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:27:15.735Z"
+  "_extractedAt": "2026-11-30T20:28:15.618Z"
 }
 ```
 
