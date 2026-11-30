@@ -40,37 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "hiAndrewQuinn"
+      "value": "speckx"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Show HN: Fork-point – Practice a language by rewinding to your first mistake"
+      "value": "I dare you to make a \"best content algorithm\" for your blog"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://github.com/hiAndrewQuinn/fork-point"
+      "value": "https://lordmatt.co.uk/technology/the-internet/blogs-and-blogging/i-dare-you-to-make-a-best-content-algorithm-for-your-blog/"
     }
   },
   "_tags": [
     "story",
-    "author_hiAndrewQuinn",
-    "story_50704833",
-    "show_hn"
+    "author_speckx",
+    "story_50705365"
   ],
-  "author": "hiAndrewQuinn",
-  "created_at": "2026-11-30T19:30:37Z",
-  "created_at_i": 1796067037,
+  "author": "speckx",
+  "created_at": "2026-11-30T20:01:26Z",
+  "created_at_i": 1796068886,
   "num_comments": 0,
-  "objectID": "50704833",
-  "points": 1,
-  "story_id": 50704833,
-  "title": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
-  "updated_at": "2026-11-30T19:33:00Z",
-  "url": "https://github.com/hiAndrewQuinn/fork-point",
+  "objectID": "50705365",
+  "points": 2,
+  "story_id": 50705365,
+  "title": "I dare you to make a \"best content algorithm\" for your blog",
+  "updated_at": "2026-11-30T20:02:45Z",
+  "url": "https://lordmatt.co.uk/technology/the-internet/blogs-and-blogging/i-dare-you-to-make-a-best-content-algorithm-for-your-blog/",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:35:08.253Z"
+  "_extractedAt": "2026-11-30T20:05:44.404Z"
 }
 ```
 
