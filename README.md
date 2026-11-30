@@ -69,7 +69,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "updated_at": "2026-11-30T20:19:14Z",
   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:20:14.438Z"
+  "_extractedAt": "2026-11-30T20:21:14.907Z"
 }
 ```
 
