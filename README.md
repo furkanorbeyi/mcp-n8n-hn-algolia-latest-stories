@@ -69,7 +69,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "updated_at": "2026-11-30T20:02:45Z",
   "url": "https://lordmatt.co.uk/technology/the-internet/blogs-and-blogging/i-dare-you-to-make-a-best-content-algorithm-for-your-blog/",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:05:44.404Z"
+  "_extractedAt": "2026-11-30T20:06:12.774Z"
 }
 ```
 
