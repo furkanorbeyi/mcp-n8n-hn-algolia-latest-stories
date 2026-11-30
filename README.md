@@ -40,36 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "frozenseven"
+      "value": "somerandomness"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Step 5 – Intelligence, Performance and Price Analysis – Artificial Analysis"
+      "value": "Situational Awareness letter. We found 20 numbers that don't reconcile"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://artificialanalysis.ai/models/step-5"
+      "value": "https://getcompound.ai/news/situational-awareness-lp-letter-review"
     }
   },
   "_tags": [
     "story",
-    "author_frozenseven",
-    "story_50704269"
+    "author_somerandomness",
+    "story_50704305"
   ],
-  "author": "frozenseven",
-  "created_at": "2026-11-30T19:00:37Z",
-  "created_at_i": 1796065237,
+  "author": "somerandomness",
+  "created_at": "2026-11-30T19:02:35Z",
+  "created_at_i": 1796065355,
   "num_comments": 0,
-  "objectID": "50704269",
+  "objectID": "50704305",
   "points": 1,
-  "story_id": 50704269,
-  "title": "Step 5 – Intelligence, Performance and Price Analysis – Artificial Analysis",
-  "updated_at": "2026-11-30T19:01:50Z",
-  "url": "https://artificialanalysis.ai/models/step-5",
+  "story_id": 50704305,
+  "title": "Situational Awareness letter. We found 20 numbers that don't reconcile",
+  "updated_at": "2026-11-30T19:03:01Z",
+  "url": "https://getcompound.ai/news/situational-awareness-lp-letter-review",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:02:02.756Z"
+  "_extractedAt": "2026-11-30T19:03:02.780Z"
 }
 ```
 
