@@ -40,36 +40,39 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "cybermango"
+      "value": "lanigone"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Bodega Cats Are Some of New York City's Most Beloved Employees"
+      "value": "Truffle 1: suspiciously cheap and bold 128GB local AI computer launches"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://www.smithsonianmag.com/travel/theyre-not-on-the-payroll-but-bodega-cats-are-some-of-new-york-citys-most-beloved-employees-180989882/"
+      "value": "https://twitter.com/itsalltruffles/status/2127462674107859063"
     }
   },
   "_tags": [
     "story",
-    "author_cybermango",
-    "story_50705468"
+    "author_lanigone",
+    "story_50705544"
   ],
-  "author": "cybermango",
-  "created_at": "2026-11-30T20:07:26Z",
-  "created_at_i": 1796069246,
+  "author": "lanigone",
+  "children": [
+    50705545
+  ],
+  "created_at": "2026-11-30T20:12:12Z",
+  "created_at_i": 1796069532,
   "num_comments": 0,
-  "objectID": "50705468",
+  "objectID": "50705544",
   "points": 1,
-  "story_id": 50705468,
-  "title": "Bodega Cats Are Some of New York City's Most Beloved Employees",
-  "updated_at": "2026-11-30T20:08:13Z",
-  "url": "https://www.smithsonianmag.com/travel/theyre-not-on-the-payroll-but-bodega-cats-are-some-of-new-york-citys-most-beloved-employees-180989882/",
+  "story_id": 50705544,
+  "title": "Truffle 1: suspiciously cheap and bold 128GB local AI computer launches",
+  "updated_at": "2026-11-30T20:13:00Z",
+  "url": "https://twitter.com/itsalltruffles/status/2127462674107859063",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:12:13.485Z"
+  "_extractedAt": "2026-11-30T20:13:13.548Z"
 }
 ```
 
