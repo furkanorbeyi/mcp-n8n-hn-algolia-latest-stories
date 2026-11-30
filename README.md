@@ -45,31 +45,31 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Linux Became Ordinary Infrastructure"
+      "value": "AI hasn't saved you any time until you've checked its work"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://deadparrotbbs.com/how-linux-became-ordinary-infrastructure/"
+      "value": "https://jeroensangers.com/2026/11/28/ai-hasnt-saved-you-any.html"
     }
   },
   "_tags": [
     "story",
     "author_speckx",
-    "story_50705722"
+    "story_50705835"
   ],
   "author": "speckx",
-  "created_at": "2026-11-30T20:24:01Z",
-  "created_at_i": 1796070241,
+  "created_at": "2026-11-30T20:31:59Z",
+  "created_at_i": 1796070719,
   "num_comments": 0,
-  "objectID": "50705722",
+  "objectID": "50705835",
   "points": 1,
-  "story_id": 50705722,
-  "title": "Linux Became Ordinary Infrastructure",
-  "updated_at": "2026-11-30T20:27:17Z",
-  "url": "https://deadparrotbbs.com/how-linux-became-ordinary-infrastructure/",
+  "story_id": 50705835,
+  "title": "AI hasn't saved you any time until you've checked its work",
+  "updated_at": "2026-11-30T20:32:58Z",
+  "url": "https://jeroensangers.com/2026/11/28/ai-hasnt-saved-you-any.html",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:32:16.143Z"
+  "_extractedAt": "2026-11-30T20:33:16.300Z"
 }
 ```
 
