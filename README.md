@@ -40,36 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "rowbin"
+      "value": "layer8"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Taking Email Back"
+      "value": "Will AI Break Cryptography This Week?"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://www.linux-magazine.com/Online/Features/Taking-Email-Back"
+      "value": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
     }
   },
   "_tags": [
     "story",
-    "author_rowbin",
-    "story_50705556"
+    "author_layer8",
+    "story_50705618"
   ],
-  "author": "rowbin",
-  "created_at": "2026-11-30T20:13:39Z",
-  "created_at_i": 1796069619,
+  "author": "layer8",
+  "created_at": "2026-11-30T20:18:15Z",
+  "created_at_i": 1796069895,
   "num_comments": 0,
-  "objectID": "50705556",
+  "objectID": "50705618",
   "points": 1,
-  "story_id": 50705556,
-  "title": "Taking Email Back",
-  "updated_at": "2026-11-30T20:16:14Z",
-  "url": "https://www.linux-magazine.com/Online/Features/Taking-Email-Back",
+  "story_id": 50705618,
+  "title": "Will AI Break Cryptography This Week?",
+  "updated_at": "2026-11-30T20:19:14Z",
+  "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:18:14.148Z"
+  "_extractedAt": "2026-11-30T20:19:14.497Z"
 }
 ```
 
