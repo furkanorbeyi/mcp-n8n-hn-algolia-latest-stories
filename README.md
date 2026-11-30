@@ -40,36 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "colinprince"
+      "value": "frozenseven"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "How Writing Leads to Thinking (and Not the Other Way Around)"
+      "value": "Step 5 – Intelligence, Performance and Price Analysis – Artificial Analysis"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+      "value": "https://artificialanalysis.ai/models/step-5"
     }
   },
   "_tags": [
     "story",
-    "author_colinprince",
-    "story_50704159"
+    "author_frozenseven",
+    "story_50704269"
   ],
-  "author": "colinprince",
-  "created_at": "2026-11-30T18:54:41Z",
-  "created_at_i": 1796064881,
+  "author": "frozenseven",
+  "created_at": "2026-11-30T19:00:37Z",
+  "created_at_i": 1796065237,
   "num_comments": 0,
-  "objectID": "50704159",
+  "objectID": "50704269",
   "points": 1,
-  "story_id": 50704159,
-  "title": "How Writing Leads to Thinking (and Not the Other Way Around)",
-  "updated_at": "2026-11-30T18:56:48Z",
-  "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+  "story_id": 50704269,
+  "title": "Step 5 – Intelligence, Performance and Price Analysis – Artificial Analysis",
+  "updated_at": "2026-11-30T19:01:50Z",
+  "url": "https://artificialanalysis.ai/models/step-5",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:01:06.055Z"
+  "_extractedAt": "2026-11-30T19:02:02.756Z"
 }
 ```
 
