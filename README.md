@@ -40,36 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "coryalthoff"
+      "value": "doener"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Will software engineers get replaced in 6 months?"
+      "value": "House Dems fume as GOP cuts Intel panel out of Jensen Huang briefing"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://coryalthoff.com/essays/will-software-engineers-get-replaced-in-6-months"
+      "value": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop"
     }
   },
   "_tags": [
     "story",
-    "author_coryalthoff",
-    "story_50704423"
+    "author_doener",
+    "story_50704558"
   ],
-  "author": "coryalthoff",
-  "created_at": "2026-11-30T19:08:12Z",
-  "created_at_i": 1796065692,
+  "author": "doener",
+  "created_at": "2026-11-30T19:16:04Z",
+  "created_at_i": 1796066164,
   "num_comments": 0,
-  "objectID": "50704423",
+  "objectID": "50704558",
   "points": 1,
-  "story_id": 50704423,
-  "title": "Will software engineers get replaced in 6 months?",
-  "updated_at": "2026-11-30T19:09:14Z",
-  "url": "https://coryalthoff.com/essays/will-software-engineers-get-replaced-in-6-months",
+  "story_id": 50704558,
+  "title": "House Dems fume as GOP cuts Intel panel out of Jensen Huang briefing",
+  "updated_at": "2026-11-30T19:16:58Z",
+  "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:16:04.921Z"
+  "_extractedAt": "2026-11-30T19:17:05.824Z"
 }
 ```
 
