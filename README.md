@@ -40,39 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "lanigone"
+      "value": "rowbin"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Truffle 1: suspiciously cheap and bold 128GB local AI computer launches"
+      "value": "Taking Email Back"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://twitter.com/itsalltruffles/status/2127462674107859063"
+      "value": "https://www.linux-magazine.com/Online/Features/Taking-Email-Back"
     }
   },
   "_tags": [
     "story",
-    "author_lanigone",
-    "story_50705544"
+    "author_rowbin",
+    "story_50705556"
   ],
-  "author": "lanigone",
-  "children": [
-    50705545
-  ],
-  "created_at": "2026-11-30T20:12:12Z",
-  "created_at_i": 1796069532,
+  "author": "rowbin",
+  "created_at": "2026-11-30T20:13:39Z",
+  "created_at_i": 1796069619,
   "num_comments": 0,
-  "objectID": "50705544",
+  "objectID": "50705556",
   "points": 1,
-  "story_id": 50705544,
-  "title": "Truffle 1: suspiciously cheap and bold 128GB local AI computer launches",
-  "updated_at": "2026-11-30T20:13:00Z",
-  "url": "https://twitter.com/itsalltruffles/status/2127462674107859063",
+  "story_id": 50705556,
+  "title": "Taking Email Back",
+  "updated_at": "2026-11-30T20:16:14Z",
+  "url": "https://www.linux-magazine.com/Online/Features/Taking-Email-Back",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:15:13.817Z"
+  "_extractedAt": "2026-11-30T20:16:14.161Z"
 }
 ```
 
