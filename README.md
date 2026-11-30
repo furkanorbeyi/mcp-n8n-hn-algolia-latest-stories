@@ -40,36 +40,37 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "droidjj"
+      "value": "mirakozoglu"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "The College Board says SAT test taker data was breached with help from AI"
+      "value": "Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+      "value": "https://github.com/mirakoz/ChargeSurf"
     }
   },
   "_tags": [
     "story",
-    "author_droidjj",
-    "story_50705898"
+    "author_mirakozoglu",
+    "story_50705952",
+    "show_hn"
   ],
-  "author": "droidjj",
-  "created_at": "2026-11-30T20:36:12Z",
-  "created_at_i": 1796070972,
+  "author": "mirakozoglu",
+  "created_at": "2026-11-30T20:39:35Z",
+  "created_at_i": 1796071175,
   "num_comments": 0,
-  "objectID": "50705898",
+  "objectID": "50705952",
   "points": 1,
-  "story_id": 50705898,
-  "title": "The College Board says SAT test taker data was breached with help from AI",
-  "updated_at": "2026-11-30T20:37:17Z",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+  "story_id": 50705952,
+  "title": "Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27",
+  "updated_at": "2026-11-30T20:40:17Z",
+  "url": "https://github.com/mirakoz/ChargeSurf",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:39:17.180Z"
+  "_extractedAt": "2026-11-30T20:40:17.342Z"
 }
 ```
 
