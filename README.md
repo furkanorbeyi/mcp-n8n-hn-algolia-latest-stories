@@ -40,36 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "speckx"
+      "value": "cybermango"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "I dare you to make a \"best content algorithm\" for your blog"
+      "value": "Bodega Cats Are Some of New York City's Most Beloved Employees"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://lordmatt.co.uk/technology/the-internet/blogs-and-blogging/i-dare-you-to-make-a-best-content-algorithm-for-your-blog/"
+      "value": "https://www.smithsonianmag.com/travel/theyre-not-on-the-payroll-but-bodega-cats-are-some-of-new-york-citys-most-beloved-employees-180989882/"
     }
   },
   "_tags": [
     "story",
-    "author_speckx",
-    "story_50705365"
+    "author_cybermango",
+    "story_50705468"
   ],
-  "author": "speckx",
-  "created_at": "2026-11-30T20:01:26Z",
-  "created_at_i": 1796068886,
+  "author": "cybermango",
+  "created_at": "2026-11-30T20:07:26Z",
+  "created_at_i": 1796069246,
   "num_comments": 0,
-  "objectID": "50705365",
-  "points": 2,
-  "story_id": 50705365,
-  "title": "I dare you to make a \"best content algorithm\" for your blog",
-  "updated_at": "2026-11-30T20:02:45Z",
-  "url": "https://lordmatt.co.uk/technology/the-internet/blogs-and-blogging/i-dare-you-to-make-a-best-content-algorithm-for-your-blog/",
+  "objectID": "50705468",
+  "points": 1,
+  "story_id": 50705468,
+  "title": "Bodega Cats Are Some of New York City's Most Beloved Employees",
+  "updated_at": "2026-11-30T20:08:13Z",
+  "url": "https://www.smithsonianmag.com/travel/theyre-not-on-the-payroll-but-bodega-cats-are-some-of-new-york-citys-most-beloved-employees-180989882/",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:07:12.576Z"
+  "_extractedAt": "2026-11-30T20:08:13.359Z"
 }
 ```
 
