@@ -69,7 +69,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "updated_at": "2026-11-30T19:05:59Z",
   "url": "https://www.paradedb.com/blog/filter-aware-vector-searchSolvingPostgres%27CountProblem",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:06:04.085Z"
+  "_extractedAt": "2026-11-30T19:07:04.743Z"
 }
 ```
 
