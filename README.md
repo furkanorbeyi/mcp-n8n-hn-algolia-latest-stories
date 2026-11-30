@@ -40,36 +40,43 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "doener"
+      "value": "francozanardi"
+    },
+    "story_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "I know, there are probably ten AI video editors launching every week lol.<p>Well, here's mine.<p>Tscaps is a project that was born ~6 months ago, as a sibling to another project I had, pycaps (built at the beginning of 2025).<p>The idea was simple: allow styling captions for videos using CSS. However, pycaps was written in Python, so for that I had to use Playwright and take screenshots, which felt painful. So, back then I built two different projects to try to fix that: pictex (which uses skia+harfbuzz to render text), and html2pic (which uses pictex to translate a subset of html+css to an image). It worked fine.<p>Fast forward to this year: I wanted a UI for pycaps, and since I was already using html+css, I decided to move away from Python and start from scratch in the browser. That's when tscaps was born.<p>It started as a &quot;video editor for captions&quot;. The main challenge back then was converting an HTML element to a rasterized image, which was not as easy as I expected (I did it using SVG foreignObject - which has its limitations).<p>Then, a few weeks ago, looking at things like Remotion or Hyperframes, I realized that rendering animations generated using HTML+CSS+JS was super easy in tscaps. So I decided to implement that, and to make it really usable for videos, you need an AI agent to drop hundreds of lines of code in minutes, so I added that too, using an MCP server.<p>Anyway, I'm posting this here so maybe someone finds it interesting!"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "House Dems fume as GOP cuts Intel panel out of Jensen Huang briefing"
+      "value": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop"
+      "value": "https://github.com/francozanardi/tscaps"
     }
   },
   "_tags": [
     "story",
-    "author_doener",
-    "story_50704558"
+    "author_francozanardi",
+    "story_50704622",
+    "show_hn"
   ],
-  "author": "doener",
-  "created_at": "2026-11-30T19:16:04Z",
-  "created_at_i": 1796066164,
+  "author": "francozanardi",
+  "created_at": "2026-11-30T19:20:00Z",
+  "created_at_i": 1796066400,
   "num_comments": 0,
-  "objectID": "50704558",
+  "objectID": "50704622",
   "points": 1,
-  "story_id": 50704558,
-  "title": "House Dems fume as GOP cuts Intel panel out of Jensen Huang briefing",
-  "updated_at": "2026-11-30T19:16:58Z",
-  "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
+  "story_id": 50704622,
+  "story_text": "I know, there are probably ten AI video editors launching every week lol.<p>Well, here&#x27;s mine.<p>Tscaps is a project that was born ~6 months ago, as a sibling to another project I had, pycaps (built at the beginning of 2025).<p>The idea was simple: allow styling captions for videos using CSS. However, pycaps was written in Python, so for that I had to use Playwright and take screenshots, which felt painful. So, back then I built two different projects to try to fix that: pictex (which uses skia+harfbuzz to render text), and html2pic (which uses pictex to translate a subset of html+css to an image). It worked fine.<p>Fast forward to this year: I wanted a UI for pycaps, and since I was already using html+css, I decided to move away from Python and start from scratch in the browser. That&#x27;s when tscaps was born.<p>It started as a &quot;video editor for captions&quot;. The main challenge back then was converting an HTML element to a rasterized image, which was not as easy as I expected (I did it using SVG foreignObject - which has its limitations).<p>Then, a few weeks ago, looking at things like Remotion or Hyperframes, I realized that rendering animations generated using HTML+CSS+JS was super easy in tscaps. So I decided to implement that, and to make it really usable for videos, you need an AI agent to drop hundreds of lines of code in minutes, so I added that too, using an MCP server.<p>Anyway, I&#x27;m posting this here so maybe someone finds it interesting!",
+  "title": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
+  "updated_at": "2026-11-30T19:21:59Z",
+  "url": "https://github.com/francozanardi/tscaps",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:21:05.734Z"
+  "_extractedAt": "2026-11-30T19:22:05.800Z"
 }
 ```
 
