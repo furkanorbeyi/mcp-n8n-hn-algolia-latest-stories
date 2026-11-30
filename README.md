@@ -70,7 +70,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "updated_at": "2026-11-30T19:33:00Z",
   "url": "https://github.com/hiAndrewQuinn/fork-point",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:33:07.554Z"
+  "_extractedAt": "2026-11-30T19:34:07.816Z"
 }
 ```
 
