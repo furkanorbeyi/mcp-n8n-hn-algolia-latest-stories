@@ -76,7 +76,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "updated_at": "2026-11-30T20:22:14Z",
   "url": "https://humandex.ai/hn",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:25:15.304Z"
+  "_extractedAt": "2026-11-30T20:26:15.601Z"
 }
 ```
 
