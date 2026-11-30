@@ -40,36 +40,37 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "adamfaik"
+      "value": "hiAndrewQuinn"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "How to clear tech debt with coding agents"
+      "value": "Show HN: Fork-point – Practice a language by rewinding to your first mistake"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://www.theaithinker.com/p/how-to-clear-tech-debt-with-coding"
+      "value": "https://github.com/hiAndrewQuinn/fork-point"
     }
   },
   "_tags": [
     "story",
-    "author_adamfaik",
-    "story_50704715"
+    "author_hiAndrewQuinn",
+    "story_50704833",
+    "show_hn"
   ],
-  "author": "adamfaik",
-  "created_at": "2026-11-30T19:24:45Z",
-  "created_at_i": 1796066685,
+  "author": "hiAndrewQuinn",
+  "created_at": "2026-11-30T19:30:37Z",
+  "created_at_i": 1796067037,
   "num_comments": 0,
-  "objectID": "50704715",
+  "objectID": "50704833",
   "points": 1,
-  "story_id": 50704715,
-  "title": "How to clear tech debt with coding agents",
-  "updated_at": "2026-11-30T19:28:01Z",
-  "url": "https://www.theaithinker.com/p/how-to-clear-tech-debt-with-coding",
+  "story_id": 50704833,
+  "title": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
+  "updated_at": "2026-11-30T19:33:00Z",
+  "url": "https://github.com/hiAndrewQuinn/fork-point",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:32:07.405Z"
+  "_extractedAt": "2026-11-30T19:33:07.554Z"
 }
 ```
 
