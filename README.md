@@ -40,36 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "somerandomness"
+      "value": "philippemnoel"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Situational Awareness letter. We found 20 numbers that don't reconcile"
+      "value": "Solving Postgres' Filtered Vector Search Problem"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://getcompound.ai/news/situational-awareness-lp-letter-review"
+      "value": "https://www.paradedb.com/blog/filter-aware-vector-searchSolvingPostgres%27CountProblem"
     }
   },
   "_tags": [
     "story",
-    "author_somerandomness",
-    "story_50704305"
+    "author_philippemnoel",
+    "story_50704340"
   ],
-  "author": "somerandomness",
-  "created_at": "2026-11-30T19:02:35Z",
-  "created_at_i": 1796065355,
+  "author": "philippemnoel",
+  "created_at": "2026-11-30T19:04:19Z",
+  "created_at_i": 1796065459,
   "num_comments": 0,
-  "objectID": "50704305",
+  "objectID": "50704340",
   "points": 1,
-  "story_id": 50704305,
-  "title": "Situational Awareness letter. We found 20 numbers that don't reconcile",
-  "updated_at": "2026-11-30T19:03:01Z",
-  "url": "https://getcompound.ai/news/situational-awareness-lp-letter-review",
+  "story_id": 50704340,
+  "title": "Solving Postgres' Filtered Vector Search Problem",
+  "updated_at": "2026-11-30T19:05:59Z",
+  "url": "https://www.paradedb.com/blog/filter-aware-vector-searchSolvingPostgres%27CountProblem",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T19:05:02.812Z"
+  "_extractedAt": "2026-11-30T19:06:04.085Z"
 }
 ```
 
