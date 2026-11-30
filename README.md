@@ -69,7 +69,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "updated_at": "2026-11-30T18:56:48Z",
   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T18:59:02.758Z"
+  "_extractedAt": "2026-11-30T19:00:03.801Z"
 }
 ```
 
