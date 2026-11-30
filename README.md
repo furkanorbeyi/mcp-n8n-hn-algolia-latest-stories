@@ -40,40 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "oggreen"
+      "value": "colinprince"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "Show HN: X12sdk – read, check and generate HIPAA X12 claim files in Python"
+      "value": "How Writing Leads to Thinking (and Not the Other Way Around)"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://github.com/owgreen-dev/x12sdk"
+      "value": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
     }
   },
   "_tags": [
     "story",
-    "author_oggreen",
-    "story_50688095",
-    "show_hn"
+    "author_colinprince",
+    "story_50704159"
   ],
-  "author": "oggreen",
-  "children": [
-    50688101
-  ],
-  "created_at": "2026-11-29T14:15:48Z",
-  "created_at_i": 1795961748,
+  "author": "colinprince",
+  "created_at": "2026-11-30T18:54:41Z",
+  "created_at_i": 1796064881,
   "num_comments": 0,
-  "objectID": "50688095",
+  "objectID": "50704159",
   "points": 1,
-  "story_id": 50688095,
-  "title": "Show HN: X12sdk – read, check and generate HIPAA X12 claim files in Python",
-  "updated_at": "2026-11-29T14:19:53Z",
-  "url": "https://github.com/owgreen-dev/x12sdk",
+  "story_id": 50704159,
+  "title": "How Writing Leads to Thinking (and Not the Other Way Around)",
+  "updated_at": "2026-11-30T18:56:48Z",
+  "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-29T14:32:28.669Z"
+  "_extractedAt": "2026-11-30T18:59:02.758Z"
 }
 ```
 
