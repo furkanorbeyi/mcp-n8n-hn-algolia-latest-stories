@@ -40,36 +40,36 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "author": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "speckx"
+      "value": "droidjj"
     },
     "title": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "AI hasn't saved you any time until you've checked its work"
+      "value": "The College Board says SAT test taker data was breached with help from AI"
     },
     "url": {
       "matchLevel": "none",
       "matchedWords": [],
-      "value": "https://jeroensangers.com/2026/11/28/ai-hasnt-saved-you-any.html"
+      "value": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
     }
   },
   "_tags": [
     "story",
-    "author_speckx",
-    "story_50705835"
+    "author_droidjj",
+    "story_50705898"
   ],
-  "author": "speckx",
-  "created_at": "2026-11-30T20:31:59Z",
-  "created_at_i": 1796070719,
+  "author": "droidjj",
+  "created_at": "2026-11-30T20:36:12Z",
+  "created_at_i": 1796070972,
   "num_comments": 0,
-  "objectID": "50705835",
+  "objectID": "50705898",
   "points": 1,
-  "story_id": 50705835,
-  "title": "AI hasn't saved you any time until you've checked its work",
-  "updated_at": "2026-11-30T20:32:58Z",
-  "url": "https://jeroensangers.com/2026/11/28/ai-hasnt-saved-you-any.html",
+  "story_id": 50705898,
+  "title": "The College Board says SAT test taker data was breached with help from AI",
+  "updated_at": "2026-11-30T20:37:17Z",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
   "_sourceUrl": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=25",
-  "_extractedAt": "2026-11-30T20:36:17.249Z"
+  "_extractedAt": "2026-11-30T20:37:17.441Z"
 }
 ```
 
